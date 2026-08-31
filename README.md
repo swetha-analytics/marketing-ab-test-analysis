@@ -13,6 +13,6 @@
 
 **Limitation noted:** Group sizes were unbalanced (564,577 in "ad" vs 23,524 in "psa"), which is common in real-world tests but worth flagging — a more balanced split in future tests would strengthen confidence further.
 
-![Conversion Rate by Group](images/conversion.png)
+<img width="752" height="567" alt="conversion" src="https://github.com/user-attachments/assets/a2f6aacd-419f-42d1-8882-305bcb96f68f" />
 
 **Tools used:** Python (pandas, scipy, matplotlib)
